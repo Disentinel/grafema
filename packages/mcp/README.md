@@ -1,5 +1,7 @@
 # @grafema/mcp
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-disentinel-grafema-13bb9259/badge.svg)](https://www.tensorblock.co/mcp/servers/github-disentinel-grafema-13bb9259)
+
 > Model Context Protocol server exposing the Grafema code graph to AI
 > agents (Claude, Cursor, Copilot, Continue, …).
 
